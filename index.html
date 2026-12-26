@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cloud Academy</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f0f4f8;
+            color: #18354b;
+            text-align: center;
+        }
+
+        header {
+            background: #163b59;
+            color: white;
+            padding: 45px 15px;
+        }
+
+        main {
+            padding: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 15px auto;
+            max-width: 420px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px #0001;
+        }
+
+        button {
+            background: #1683bd;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>مرحباً بك في Cloud Academy</h1>
+    <p>تعلم الحوسبة السحابية بطريقة سهلة</p>
+</header>
+
+<main>
+    <h2>الدورات التعليمية</h2>
+
+    <div class="card">
+        <h3>الحوسبة السحابية</h3>
+        <p>تعرف على الخدمات السحابية.</p>
+    </div>
+
+    <div class="card">
+        <h3>قواعد البيانات</h3>
+        <p>تعلم تخزين البيانات وإدارتها.</p>
+    </div>
+
+    <div class="card">
+        <h3>استضافة المواقع</h3>
+        <p>تعلم نشر المواقع على الإنترنت.</p>
+    </div>
+
+    <button onclick="showMessage()">اضغط هنا</button>
+    <p id="message"></p>
+</main>
+
+<script>
+    function showMessage() {
+        document.getElementById("message").innerText =
+            "أهلاً بك في عالم الحوسبة السحابية!";
+    }
+</script>
+
+</body>
+</html>
